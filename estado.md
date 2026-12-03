@@ -1,15 +1,15 @@
 # Estado de la lista
 
-Actualizado: `2026-12-01T22:40:18+00:00`
+Actualizado: `2026-12-03T03:51:29+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **81**
+- Fuentes totales incluidas: **80**
 
 ## Fuentes encontradas
 
 - La 1: 2
-- La 2: 2
+- La 2: 3
 - 24h: 3
 - Teledeporte: 2
 - Clan: 4
@@ -29,7 +29,7 @@ Actualizado: `2026-12-01T22:40:18+00:00`
 - Canal Sur Más Noticias: 2
 - TV3: 2
 - TV3 CAT: 4
-- 3CatInfo: 6
+- 3CatInfo: 4
 - 33: 4
 - SX3: 4
 - Esport3: 3
@@ -81,20 +81,20 @@ Actualizado: `2026-12-01T22:40:18+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 576 entradas
-- IPTV-org España: ok — 317 entradas
+- IPTV-org España: ok — 303 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 56
-- Conservados por restricción geográfica, sin comprobar: 25
-- Descartados: 33
+- Comprobados (manifiesto y fragmento): 54
+- Conservados por restricción geográfica, sin comprobar: 26
+- Descartados: 34
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (IPTV-org España): Descartado — HTTP Error 404: Not Found
+- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
@@ -128,6 +128,8 @@ Actualizado: `2026-12-01T22:40:18+00:00`
 - 3CatInfo (TDTChannels): Conservado por geobloqueo — HTTP Error 403: geofence:blocked
 - 3CatInfo (TDTChannels): Conservado por geobloqueo — HTTP Error 403: geofence:blocked
 - 3CatInfo (TDTChannels): Conservado por geobloqueo — HTTP Error 403: geofence:blocked
+- 3CatInfo (TDTChannels): Descartado — The read operation timed out
+- 3CatInfo (TDTChannels): Descartado — The read operation timed out
 - 33 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: geofence:blocked
 - 33 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: geofence:blocked
 - 33 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: geofence:blocked
