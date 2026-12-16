@@ -1,23 +1,23 @@
 # Estado de la lista
 
-Actualizado: `2026-12-14T20:54:38+00:00`
+Actualizado: `2026-12-16T00:23:42+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **83**
+- Fuentes totales incluidas: **84**
 
 ## Fuentes encontradas
 
-- La 1: 2
+- La 1: 3
 - La 2: 3
 - 24h: 3
 - Teledeporte: 2
 - Clan: 4
-- TRECE: 3
+- TRECE: 2
 - Squirrel: 1
 - BOM Cine: 1
 - Euronews: 1
-- El Toro TV: 2
+- El Toro TV: 3
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
@@ -81,14 +81,14 @@ Actualizado: `2026-12-14T20:54:38+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 574 entradas
-- IPTV-org España: ok — 314 entradas
+- IPTV-org España: ok — 321 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 580 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 57
+- Comprobados (manifiesto y fragmento): 58
 - Conservados por restricción geográfica, sin comprobar: 26
 - Descartados: 28
 
