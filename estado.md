@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-16T15:25:07+00:00`
+Actualizado: `2026-12-17T10:58:30+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
@@ -81,7 +81,7 @@ Actualizado: `2026-12-16T15:25:07+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 574 entradas
-- IPTV-org España: ok — 321 entradas
+- IPTV-org España: ok — 322 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 580 entradas
 
@@ -98,7 +98,7 @@ Actualizado: `2026-12-16T15:25:07+00:00`
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- Teledeporte (Teleonline): Descartado — HTTP Error 500: Internal Server Error
+- Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - FDF (Free-TV España): Descartado — HTTP Error 400: Bad Request
