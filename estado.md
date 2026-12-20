@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-12-19T10:03:15+00:00`
+Actualizado: `2026-12-20T10:09:59+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **84**
+- Fuentes totales incluidas: **83**
 
 ## Fuentes encontradas
 
@@ -21,7 +21,7 @@ Actualizado: `2026-12-19T10:03:15+00:00`
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
-- Real Madrid TV: 3
+- Real Madrid TV: 2
 - Telemadrid: 1
 - La Otra: 1
 - Canal Sur Andalucía: 3
@@ -81,16 +81,16 @@ Actualizado: `2026-12-19T10:03:15+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 575 entradas
-- IPTV-org España: ok — 328 entradas
-- Free-TV España: ok — 48 entradas
+- IPTV-org España: ok — 327 entradas
+- Free-TV España: ok — 49 entradas
 - Teleonline: ok — 580 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 60
+- Comprobados (manifiesto y fragmento): 59
 - Conservados por restricción geográfica, sin comprobar: 24
-- Descartados: 28
+- Descartados: 29
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
@@ -112,6 +112,7 @@ Actualizado: `2026-12-19T10:03:15+00:00`
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
+- Real Madrid TV (IPTV-org España): Descartado — <urlopen error timed out>
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found

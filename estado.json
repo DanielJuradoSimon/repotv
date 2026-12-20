@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T10:03:15+00:00",
+  "generated_at_utc": "2026-12-20T10:09:59+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -59,7 +59,7 @@
     "Negocios TV": 2,
     "El País": 1,
     "RNE para todos": 2,
-    "Real Madrid TV": 3,
+    "Real Madrid TV": 2,
     "Telemadrid": 1,
     "La Otra": 1,
     "Canal Sur Andalucía": 3,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 84,
+  "total_stream_sources": 83,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,13 +98,13 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 328
+      "entries": 327
     },
     {
       "name": "Free-TV España",
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_spain.m3u8",
       "status": "ok",
-      "entries": 48
+      "entries": 49
     },
     {
       "name": "Teleonline",
@@ -116,9 +116,9 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 112,
-    "passed": 60,
+    "passed": 59,
     "geo_restricted": 24,
-    "failed": 28,
+    "failed": 29,
     "checks": [
       {
         "channel": "La 1",
@@ -446,8 +446,8 @@
         "channel": "Real Madrid TV",
         "source": "IPTV-org España",
         "url": "http://90.163.85.113:8093/stream/26/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "<urlopen error timed out>"
       },
       {
         "channel": "Telemadrid",
