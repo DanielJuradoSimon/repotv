@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-21T11:50:51+00:00`
+Actualizado: `2026-12-22T11:37:57+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **44**
@@ -100,7 +100,7 @@ Actualizado: `2026-12-21T11:50:51+00:00`
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- Teledeporte (Teleonline): Descartado — HTTP Error 500: Internal Server Error
+- Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - FDF (Free-TV España): Descartado — HTTP Error 400: Bad Request
@@ -114,7 +114,7 @@ Actualizado: `2026-12-21T11:50:51+00:00`
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
-- Real Madrid TV (IPTV-org España): Descartado — <urlopen error timed out>
+- Real Madrid TV (TDTChannels): Descartado — HTTP Error 404: Not Found
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found
