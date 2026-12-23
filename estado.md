@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-22T11:37:57+00:00`
+Actualizado: `2026-12-23T11:29:31+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **44**
